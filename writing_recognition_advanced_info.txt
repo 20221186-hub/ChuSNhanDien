@@ -1,0 +1,5 @@
+Advanced Hand Writing Recognition Model
+Number of classes: 62
+Classes: 0-9 (digits), A-Z (uppercase), a-z (lowercase)
+Input shape: (28, 28, 1)
+Model architecture: Advanced CNN with BatchNormalization and Dropout
